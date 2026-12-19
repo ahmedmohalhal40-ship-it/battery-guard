@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "notes": "إضافة فحص التحديثات التلقائي واليدوي مع إشعار عند وجود نسخة أحدث.",
+  "apkBase64Url": "https://raw.githubusercontent.com/ahmedmohalhal40-ship-it/battery-guard/main/battery-guard.apk.b64",
+  "sha256": "c75642027c15c170ae46bb682f8b50427f9c6961561a01956495645ccd8dd978"
+}
